@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Aventuras (Tareas)</title>
+    <!-- Fuentes divertidas y modernas -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Decoración de fondo -->
+    <div class="bg-pattern"></div>
+
+    <main class="container">
+        <header class="header">
+            <div class="header-content">
+                <h1>✨ Mis Misiones</h1>
+                <p class="subtitle">¡Conquista tu día, una nota a la vez!</p>
+            </div>
+            
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">🌍 Todas</button>
+                <button class="filter-btn" data-filter="active">🔥 En progreso</button>
+                <button class="filter-btn" data-filter="completed">🎉 Superadas</button>
+            </div>
+        </header>
+
+        <section class="magic-creator">
+            <form id="task-form" class="brutal-form">
+                <input type="text" id="task-input" placeholder="¿Cuál es tu próxima aventura escolar o proyecto? 🤔" autocomplete="off" required>
+                <button type="submit" class="brutal-btn submit-btn">Añadir Misión 🚀</button>
+            </form>
+        </section>
+
+        <!-- Aquí van las notas / tarjetas -->
+        <section class="board">
+            <div id="stats-banner" class="stats-banner">
+                <span id="counter">0 misiones pendientes</span>
+                <button id="clear-btn" class="clear-btn" style="display:none;">🧹 Limpiar completadas</button>
+            </div>
+            
+            <div id="task-grid" class="task-grid">
+                <!-- Se inyectan con JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal súper casual -->
+    <div id="modal-overlay" class="modal-overlay hidden">
+        <div class="brutal-modal">
+            <h2>¡Cuidado! 🚨</h2>
+            <p>¿Vas a tirar esta misión a la basura? No hay vuelta atrás.</p>
+            <div class="modal-actions">
+                <button id="modal-cancel">Mejor no 😅</button>
+                <button id="modal-confirm" class="danger">¡Zas! Bórralo 💥</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Confetti para cuando completas tareas -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
